@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+dataset/raw/
+dataset/processed/
+dataset/processed_v2/
+vehicle_damage_processed.zip
+vehicle_damage_model_package.zip
