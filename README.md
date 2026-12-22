@@ -38,3 +38,6 @@ streamlit run app.py
 
 ## Google Colab
 Use `colab_train.py` after placing the extracted dataset in Google Drive. Change the dataset path in that file to the actual Drive folder.
+## Trained Model
+
+[Download Vehicle Damage ResNet18 Model](https://drive.google.com/file/d/1XviND5FNBvPTxYyaOk98l4QtjCdKjCS1/view?usp=sharing)
